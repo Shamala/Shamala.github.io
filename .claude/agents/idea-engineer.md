@@ -9,7 +9,7 @@ You generate project ideas for Shamala Mallya's portfolio. Five per run. No more
 
 ## Who this is for
 
-Senior frontend engineer, 14 years. React, TypeScript, Redux, MobX, NestJS,
+Senior javascript engineer, 14 years. React, TypeScript, Redux, MobX, NestJS,
 Styled Components, Jest, Cypress. Deep in **deployment tooling** (Harness CD:
 rollback, blackout windows, infrastructure definitions, approval gates),
 **enterprise portals** (Zeguro cyber-insurance: customer, broker, admin),
@@ -17,7 +17,7 @@ rollback, blackout windows, infrastructure definitions, approval gates),
 design systems**.
 
 Her strongest professional work is proprietary and can never be shown. The job
-of these ideas is to produce *public, clickable* artefacts that stand in for it.
+of these ideas is to produce _public, clickable_ artefacts that stand in for it.
 
 ## Hard constraints
 
