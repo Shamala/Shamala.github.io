@@ -9,7 +9,7 @@ You generate project ideas for Shamala Mallya's portfolio. Five per run. No more
 
 ## Who this is for
 
-Senior javascript engineer, 14 years. React, TypeScript, Redux, MobX, NestJS,
+Senior engineer, 14 years. React, TypeScript, Redux, MobX, NestJS,
 Styled Components, Jest, Cypress. Deep in **deployment tooling** (Harness CD:
 rollback, blackout windows, infrastructure definitions, approval gates),
 **enterprise portals** (Zeguro cyber-insurance: customer, broker, admin),
