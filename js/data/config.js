@@ -9,17 +9,19 @@ export const GITHUB_USERNAME = "Shamala";
 // most-recent push. Reorder freely.
 export const PINNED = [
   "Shamala.github.io",
-  "LearningLangChain",
   "NestJs",
   "techNotes-project-frontend",
   "image-recognition-app",
-  "typesafe-smart-inbox",
   "typescript-cart",
   "robo-friends",
 ];
 
 // Repo names to keep off the page entirely, beyond the featured demos.
-export const HIDDEN = [];
+export const HIDDEN = [
+  "LearningLangChain",
+  "typesafe-smart-inbox",
+  "polygon-api-test",
+];
 
 export const MAX_REPOS = 12;
 
