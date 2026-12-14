@@ -331,6 +331,7 @@
   top: 8px;
   width: 12px;
   height: 12px;
+  box-sizing: border-box; /* `*` skips pseudo-elements; keeps the dot centred on the line */
   border-radius: 50%;
   background: var(--paper);
   border: 2px solid var(--ink-3);
